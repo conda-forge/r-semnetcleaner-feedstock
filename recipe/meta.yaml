@@ -3,7 +3,7 @@
 
 package:
   name: r-semnetcleaner
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 36916cb0f80df972553a4cdd560104b505cb093a576bfb4ecc1857f611729ee3
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
